@@ -1,0 +1,17 @@
+00:00:01.040 |N| Application PrintSystemInfo: Ryujinx Nextendo Version: 1.10.6
+00:00:02.264 |E| Cpu InvalidAccessHandler: Invalid memory access at virtual address 0x000000000881E434.
+00:00:02.402 |I| Loader Start: Application Loaded: <Unknown Name> v<Unknown Version> [42000000f11f0180] [64-bit]
+00:00:04.049 |E| {Common} Application : Unhandled exception caught: Ryujinx.HLE.Exceptions.ServiceNotImplementedException: Ryujinx.HLE.HOS.Services.Am.Omm.IOperationModeManager: 0
+00:00:01.022 |N| Application PrintSystemInfo: Ryujinx Nextendo Version: 1.10.6
+00:00:02.125 |E| Cpu InvalidAccessHandler: Invalid memory access at virtual address 0x000000000881E434.
+00:00:02.236 |I| Loader Start: Application Loaded: <Unknown Name> v<Unknown Version> [42000000f11f0180] [64-bit]
+00:00:03.680 |W| {Common} KernelIpc CallCmifMethod: Missing service Ryujinx.HLE.HOS.Services.Am.Omm.IOperationModeManager: 0 ignored
+00:00:03.711 |W| {Nv} ServiceNv Open: Cannot find file device "/dev/nvdisp-disp0"!
+00:00:06.746 |I| GUI.WindowThread Application UpdateFrame: [Nextendo] guest main process exited; stopping emulation
+00:00:01.039 |N| Application PrintSystemInfo: Ryujinx Nextendo Version: 1.10.6
+00:00:02.085 |E| Cpu InvalidAccessHandler: Invalid memory access at virtual address 0x000000000881E434.
+00:00:02.201 |I| Loader Start: Application Loaded: Firmware Application Flip180 v0.2.1 [010000000000100d] [64-bit]
+00:00:05.601 |W| {Vi:m} KernelIpc CallCmifMethod: Missing service Ryujinx.HLE.HOS.Services.Vi.RootService.ApplicationDisplayService.ISystemDisplayService: 1202 ignored
+00:00:05.846 |W| HLE.GuestThread.28 KernelSvc : WaitSynchronization(handleIndex: 0x00000000) = InvalidHandle
+00:00:05.846 |W| HLE.GuestThread.28 KernelSvc : WaitSynchronization(handleIndex: 0x00000000) = InvalidHandle
+00:00:05.974 |W| HLE.GuestThread.28 KernelSvc : WaitSynchronization(handleIndex: 0x00000000) = InvalidHandle
